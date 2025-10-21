@@ -130,7 +130,7 @@ System.out.println(game.getScore());  // "Win for Bob"
 
 ### Blog Post
 
-Read the complete analysis: [Beyond Extract Method: What Elite Developers See in the Tennis Kata](docs/blog-post.md)
+Read the complete analysis: [Beyond Extract Method: What Elite Developers See in the Tennis Kata](https://blog.stackshala.com/beyond-extract-method-what-elite-developers-see-in-the-tennis-kata/)
 
 ### Key Concepts Demonstrated
 
